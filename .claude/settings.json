@@ -6,7 +6,25 @@
       "mcp__Notion__notion-search",
       "mcp__Notion__notion-query-data-sources",
       "mcp__Notion__notion-create-pages",
-      "mcp__Notion__notion-update-page"
+      "mcp__Notion__notion-update-page",
+      "Bash(python -m blogdraft *)",
+      "Bash(python -m pytest *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(cp *)",
+      "Bash(mkdir *)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Artifact",
+      "ToolSearch",
+      "WebSearch",
+      "ListAgents",
+      "mcp__claude-code-remote__send_message",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__list_events",
+      "mcp__claude-code-remote__list_sessions"
     ]
   }
 }
