@@ -347,6 +347,7 @@ def test_import_passes_waiting_to_store_info(tmp_path):
                                   "waiting": "캐치테이블 웨이팅 가능"}, tmp_path)
     visit = load_visit(folder)
     assert dict(render.info_lines(visit, None))["웨이팅"] == "캐치테이블 웨이팅 가능"
+    assert "방문일" not in dict(render.info_lines(visit, None))
 
 
 def test_place_public_info_reaches_prompt_and_store_info(visit_dir):

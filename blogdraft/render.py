@@ -37,7 +37,6 @@ def info_lines(visit: dict[str, Any], place_info: dict[str, Any] | None) -> list
         ("영업시간", place.get("hours", "")),
         ("주차", v.get("parking", "")),
         ("웨이팅", v.get("waiting", "")),
-        ("방문일", v.get("date", "")),
     ]
     menus = [
         m["name"] + (f" {_won(m['price'])}" if m.get("price") not in (None, "") else "")
